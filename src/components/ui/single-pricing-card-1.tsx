@@ -69,7 +69,7 @@ export function Pricing() {
 										<span>/month</span>
 									</div>
 									<Button className="w-full" variant="outline" asChild>
-										<a href="https://app.cometra.cloud" target="_blank" rel="noopener noreferrer">Start for Free</a>
+										<a href="https://app.cometra.cloud" target="_blank" rel="noopener noreferrer">Get Started</a>
 									</Button>
 								</div>
 							</div>
@@ -99,7 +99,7 @@ export function Pricing() {
 										<span>/year</span>
 									</div>
 									<Button className="w-full" asChild>
-										<a href="https://app.cometra.cloud" target="_blank" rel="noopener noreferrer">Start for Free</a>
+										<a href="https://app.cometra.cloud" target="_blank" rel="noopener noreferrer">Get Started</a>
 									</Button>
 								</div>
 							</div>

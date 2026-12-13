@@ -85,7 +85,7 @@ export default function IntegrationsSection() {
                         <p className="text-muted-foreground">Join 100+ local shops using Cometra for counter sales, online orders, stock and accounts.</p>
 
                         <RainbowButton asChild>
-                            <Link href="https://app.cometra.cloud">Start for Free</Link>
+                            <Link href="https://app.cometra.cloud">Get Started</Link>
                         </RainbowButton>
                     </div>
                 </div>

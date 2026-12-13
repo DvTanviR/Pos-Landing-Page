@@ -104,7 +104,7 @@ export function HeroSection() {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                 >
-                                    <RainbowButton>Start for Free</RainbowButton>
+                                    <RainbowButton>Get Started</RainbowButton>
                                 </a>
 
                                 </div>
@@ -222,7 +222,7 @@ const HeroHeader = () => {
                                     size="sm"
                                     className={cn(isScrolled && 'lg:hidden')}>
                                     <a href={'https://app.cometra.cloud'} target="_blank" rel="noopener noreferrer">
-                                        <span>Start for Free</span>
+                                        <span>Get Started</span>
                                     </a>
                                 </Button>
                                 <Button
@@ -230,7 +230,7 @@ const HeroHeader = () => {
                                     size="sm"
                                     className={cn(isScrolled ? 'lg:inline-flex' : 'hidden')}>
                                     <a href={'https://app.cometra.cloud'} target="_blank" rel="noopener noreferrer">
-                                        <span>Start for Free</span>
+                                        <span>Get Started</span>
                                     </a>
                                 </Button>
                             </div>
