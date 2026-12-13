@@ -44,7 +44,7 @@ const GooglePaLM = (props: React.SVGProps<SVGSVGElement>) => (
 
 export default function IntegrationsSection() {
     return (
-        <section>
+        <section className="overflow-x-clip">
             <div className="py-16 md:py-20">
                 <div className="mx-auto max-w-5xl px-6">
                     <div className="aspect-16/10 group relative mx-auto flex max-w-[22rem] items-center justify-between sm:max-w-sm">

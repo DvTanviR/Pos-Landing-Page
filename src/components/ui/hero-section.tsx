@@ -13,7 +13,7 @@ const transitionVariants = {
     item: {
         hidden: {
             opacity: 0,
-            filter: 'blur(12px)',
+            filter: 'blur(4px)',
             y: 12,
         },
         visible: {
@@ -22,8 +22,8 @@ const transitionVariants = {
             y: 0,
             transition: {
                 type: 'spring',
-                bounce: 0.3,
-                duration: 1.5,
+                bounce: 0.15,
+                duration: 0.85,
             },
         },
     },
@@ -44,8 +44,8 @@ export function HeroSection() {
                                     container: {
                                         visible: {
                                             transition: {
-                                                staggerChildren: 0.05,
-                                                delayChildren: 0.75,
+                                                staggerChildren: 0.08,
+                                                delayChildren: 0.08,
                                             },
                                         },
                                     },
@@ -123,6 +123,7 @@ export function HeroSection() {
                                 alt="Cometra dashboard showing sales, revenue, expenses and profit"
                                 width={1350}
                                 height={690}
+                                fetchPriority="high"
                                 className="block h-auto w-full"
                             />
                         </div>
